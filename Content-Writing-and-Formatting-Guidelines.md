@@ -198,7 +198,7 @@ This could be the "short version" explanation:
 1. "Add a data grid to the page.
 2. ..."
 
-# 5 Guidelines for Writing and Formatting the Mendix Reference Guide
+# 6 Guidelines for Writing and Formatting the Mendix Reference Guide
 
 When writing for the Mendix Reference Guide, consider these guidelines: 
 
