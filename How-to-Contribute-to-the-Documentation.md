@@ -1,4 +1,4 @@
-## 1 Introduction
+# 1 Introduction
 
 The documentation is open to the Mendix community, which means you can make changes and add to it in ways that you see necessary. Do you see a how-to that is inaccurate or a section of the reference guide that needs to be updated for UI changes? Now you can help us improve the documentation for the whole Mendix community!
 
@@ -19,7 +19,7 @@ All documentation contributions may undergo changes after editing according to o
 * Add to and edit existing documentation
 * Create a new how-to using the Mendix how-to template
 
-## 2 Prerequisites
+# 2 Prerequisites
 
 Before starting with this how-to, make sure you have completed the following prerequisites:
 
@@ -30,7 +30,7 @@ We recommend the use of the following tools for contributing to the Mendix docum
 * For writing and editing documentation – Visual Studio Code (with which you can preview your Markdown styling)
 * For commiting your documentation – SourceTree or GitHub for Windows
 
-## 3 Editing the Existing Documentation
+# 3 Editing the Existing Documentation
 
 To edit the existing documentation (for example, the reference guide or a how-to), follow these steps:
 
@@ -38,7 +38,7 @@ To edit the existing documentation (for example, the reference guide or a how-to
 2. Find the files in the repository and make your changes (make sure your changes align with our [Content Writing and Formatting Guidelines](Content+Writing+and+Formatting+Guidelines)).
 3. Create a pull request.
 
-## 4 Writing a New How-to
+# 4 Writing a New How-to
 
 To add a new how-to to our documentation and submit it to our documentation, follow these steps:
 
@@ -55,7 +55,7 @@ You may receive a response to your pull request asking for verification of speci
 
 </div>
 
-## <a name="NamingNewFilesandImages"></a>5 Naming New How-to Files and Images
+# <a name="NamingNewFilesandImages"></a>5 Naming New How-to Files and Images
 
 When writing a new how-to, make sure the Markdown file name is the same as the title of the how-to. Use a plus sign ("+") between each word of your file name (for example, "Clear+Warning+Messages").
 
@@ -63,7 +63,7 @@ When adding new image files, make sure the image file name describes what the im
 
 The following image file types are allowed: .jpg, .png, .gif.
 
-## 6 Related Content
+# 6 Related Content
 
 * [How-to Template](The+How+to+Template+Page)
 * [Content Writing and Formatting Guidelines](Content+Writing+and+Formatting+Guidelines)
