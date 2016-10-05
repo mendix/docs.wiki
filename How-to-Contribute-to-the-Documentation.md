@@ -12,7 +12,8 @@ To work on the documentation in GitHub, you will be using Markdown. For details 
 
 All documentation contributions may undergo changes after editing according to our internal style guide.
 
-</div></br>
+</div>
+</br>
 
 **This how-to will teach you how to do the following:**
 
