@@ -21,10 +21,6 @@ All documentation contributions may undergo changes after editing according to o
 
 # 2 Prerequisites
 
-Before starting with this how-to, make sure you have completed the following prerequisites:
-
-* Have a GitHub account (sign up [here](https://github.com/join))
-
 We recommend the use of the following tools for contributing to the Mendix documentation:
 
 * For writing and editing documentation – Visual Studio Code (with which you can preview your Markdown styling)
