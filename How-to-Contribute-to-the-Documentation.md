@@ -65,5 +65,5 @@ The following image file types are allowed: .jpg, .png, .gif.
 
 # 6 Related Content
 
-* [How-to Template](The+How+to+Template+Page)
-* [Content Writing and Formatting Guidelines](Content+Writing+and+Formatting+Guidelines)
+* [How-to Template](https://github.com/mendix/docs/wiki/How%20To%20Template)
+* [Content Writing and Formatting Guidelines](https://github.com/mendix/docs/wiki/Content+Writing+and+Formatting+Guidelines)
