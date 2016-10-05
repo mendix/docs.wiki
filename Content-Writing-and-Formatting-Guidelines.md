@@ -4,7 +4,7 @@ This document presents guidelines for creating a common voice, style, and struct
 
 # 2 Types of Documentation
 
-## 2.1 The How-to's
+## 2.1 The How-To's
 
 The how-to's are contextual and version-specific guides on Mendix topics that take you through the necessary steps to achieve a goal, whether it's adding a Google Maps widget to your UI, importing Excel files, or consuming a web service. The how-to's use relevant information on Mendix components to create realistic scenarios with specific contexts, and they should deliver functionalities.
 
