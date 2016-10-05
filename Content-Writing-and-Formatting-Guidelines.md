@@ -81,7 +81,7 @@ These are some tips to consider when formatting Markdown:
 
 # 5 Guidelines for Writing and Formatting the How-To's
 
-This section presents detailed guidlines for writing a how-to. Read this section while referencing the [How-to Template](The+How+to+Template+Page).
+This section presents detailed guidlines for writing a how-to. Read this section while referencing the [How-To Template](https://github.com/mendix/docs/wiki/How%20To%20Template).
 
 ## 5.1 How-to Sections
 
