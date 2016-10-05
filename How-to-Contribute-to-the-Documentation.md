@@ -35,7 +35,7 @@ We recommend the use of the following tools for contributing to the Mendix docum
 To edit the existing documentation (for example, the reference guide or a how-to), follow these steps:
 
 1. Click **Edit on GitHub** in the upper-right corner of the specific Mendix documentation page that you want to work on.
-2. Find the files in the repository and make your changes (make sure your changes align with our [Content Writing and Formatting Guidelines](Content+Writing+and+Formatting+Guidelines)).
+2. Find the files in the repository and make your changes (make sure your changes align with our [Content Writing and Formatting Guidelines](https://github.com/mendix/docs/wiki/Content+Writing+and+Formatting+Guidelines)).
 3. Create a pull request.
 
 # 4 Writing a New How-to
@@ -43,7 +43,7 @@ To edit the existing documentation (for example, the reference guide or a how-to
 To add a new how-to to our documentation and submit it to our documentation, follow these steps:
 
 1. Click **Write a new how-to** on the Mendix documentation homepage.
-2. From the repository, save a copy of the [How-To Template](The+How+to+Template+Page) locally in order to use it.
+2. From the repository, save a copy of the [How-To Template](https://github.com/mendix/docs/wiki/How%20To%20Template) locally in order to use it.
 3. Follow the guidelines in the template for writing your how-to, and make sure the text aligns with our [Content Writing and Formatting Guidelines](Content+Writing+and+Formatting+Guidelines).
 4. Take screenshots for the how-to and add them to a new sub-folder in the **attachments** folder. For more details on working with images, see [5 Naming New Files and Images](#NamingNewFilesandImages).
 5. To merge your new how-to files, fork the GitHub repository, and add your files.
