@@ -8,12 +8,7 @@ All of the Mendix documentation is stored in GitHub. With a GitHub profile, you 
 
 To work on the documentation in GitHub, you will be using Markdown. For details on this easy-to-use syntax, see the [GitHub Guide to Mastering Markdown](https://guides.github.com/features/mastering-markdown/).
 
-<div class="alert alert-info">
-
-All documentation contributions may undergo changes after editing according to our internal style guide.
-
-</div>
-</br>
+Please note that all documentation contributions may undergo changes after editing according to our internal style guide.
 
 **This how-to will teach you how to do the following:**
 
@@ -24,8 +19,8 @@ All documentation contributions may undergo changes after editing according to o
 
 We recommend the use of the following tools for contributing to the Mendix documentation:
 
-* For writing and editing documentation – Visual Studio Code (with which you can preview your Markdown styling)
-* For commiting your documentation – SourceTree or GitHub for Windows
+* For writing and editing documentation – [Visual Studio Code](https://code.visualstudio.com) (with which you can preview your Markdown styling)
+* For commiting your documentation – [SourceTree](https://www.sourcetreeapp.com/) or [GitHub Desktop](https://desktop.github.com/)
 
 # 3 Editing the Existing Documentation
 
